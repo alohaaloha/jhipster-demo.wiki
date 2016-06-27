@@ -6,3 +6,4 @@
 4. Napraviti šemu baze podataka.
 5. U konfiguracionom fajlu src/main/resource/config/application-dev.yml podesti url baze podataka i kredencijale
 6. Pokrenuti main iz klase src/main/java/com/mycompany/myapp/PinfProApp.java
+7. Pokrenuti sve sql skripte iz foldera SQLScripts
