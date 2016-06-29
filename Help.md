@@ -7,4 +7,4 @@ Ukoliko sa šemom baze nešto ne valja, ne funkcioniše kako treba uvek možete 
    * Pokrenite SQL skriptu (SQLScripts/procedura.sql)
    * Pokrenite SQL skriptu (SQLScripts/TimestampNoDefaultResolver.sql)
 
-**NAPOMENA: ** Ne zaboravite setovati vaše kredencijale za bazu unutar "src/main/resource/config/application-dev.yml" konfiguracionog fajla.
+**NAPOMENA:** Ne zaboravite setovati vaše kredencijale za bazu unutar "src/main/resource/config/application-dev.yml" konfiguracionog fajla.
